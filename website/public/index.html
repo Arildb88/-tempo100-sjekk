@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b29">
+  <meta name="description" content="Sjekk om tilhengeren er registrert med Tempo 100-godkjenning. Enkel skiltgjenkjenning og oppslag fra mobilen.">
+  <title>Tempo 100 – Tilhengersjekk</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Tempo 100 – hjem">
+      <span class="brand-mark" aria-hidden="true">100</span>
+      <span>Tempo <strong>100</strong></span>
+    </a>
+    <nav aria-label="Hovedmeny">
+      <a href="#slik-fungerer-det" data-no="Slik fungerer det" data-en="How it works">Slik fungerer det</a>
+      <a href="https://api.tempo100.eu/personvern" data-no="Personvern" data-en="Privacy">Personvern</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-toggle" type="button" aria-label="Switch language">EN</button>
+      <a class="button button-small" href="https://api.tempo100.eu/" data-no="Åpne sjekken" data-en="Open checker">Åpne sjekken</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span><span data-no="For norske tilhengere" data-en="For Norwegian trailers">For norske tilhengere</span></div>
+        <h1 data-no="Kan tilhengeren kjøres i 100 km/t?" data-en="Is the trailer approved for 100 km/h?">Kan tilhengeren kjøres i 100 km/t?</h1>
+        <p class="hero-lead" data-no="Tempo 100 Tilhengersjekk hjelper deg med å slå opp om Tempo 100-godkjenning er registrert på tilhengeren." data-en="Tempo 100 Trailer Check helps you look up whether Tempo 100 approval is registered for a trailer.">Tempo 100 Tilhengersjekk hjelper deg med å slå opp om Tempo 100-godkjenning er registrert på tilhengeren.</p>
+        <div class="hero-actions">
+          <a class="button" href="https://api.tempo100.eu/" data-no="Prøv tilhengersjekken" data-en="Try the trailer checker">Prøv tilhengersjekken <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#slik-fungerer-det" data-no="Se hvordan det fungerer" data-en="See how it works">Se hvordan det fungerer <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="service-status" role="status" aria-live="polite">
+          <span class="status-indicator" aria-hidden="true"></span>
+          <span class="status-label" data-no="Kontrollerer at tjenesten svarer …" data-en="Checking service availability …">Kontrollerer at tjenesten svarer …</span>
+        </div>
+      </div>
+
+      <div class="preview-wrap" aria-label="Eksempel på appvisning">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="phone-card">
+          <div class="phone-top"><span class="phone-camera"></span><span data-no="Tilhengersjekk" data-en="Trailer check">Tilhengersjekk</span><span class="phone-menu">•••</span></div>
+          <div class="phone-content">
+            <span class="phone-label" data-no="REGISTRERINGSNUMMER" data-en="REGISTRATION NUMBER">REGISTRERINGSNUMMER</span>
+            <div class="plate-box"><span class="plate-country">N</span><strong>AB 12345</strong></div>
+            <div class="mock-result">
+              <span class="result-check" aria-hidden="true">✓</span>
+              <div><strong data-no="Tempo 100 registrert" data-en="Tempo 100 registered">Tempo 100 registrert</strong><span data-no="Eksempelvisning · fiktivt skilt" data-en="Sample view · fictional plate">Eksempelvisning · fiktivt skilt</span></div>
+            </div>
+            <div class="phone-detail"><span data-no="Kontrollert mot kjøretøyregisteret" data-en="Checked against the vehicle register">Kontrollert mot kjøretøyregisteret</span><span>›</span></div>
+            <a class="phone-button" href="https://api.tempo100.eu/" data-no="Sjekk et skilt" data-en="Check a plate">Sjekk et skilt</a>
+          </div>
+        </div>
+        <div class="preview-caption"><span class="caption-icon">↗</span><span data-no="Slik kan appen vise et oppslagsresultat" data-en="Example of an app lookup result">Slik kan appen vise et oppslagsresultat</span></div>
+      </div>
+    </section>
+
+    <section class="feature-strip" aria-label="Funksjoner">
+      <article><span class="feature-icon">01</span><div><h2 data-no="Skriv eller skann" data-en="Type or scan">Skriv eller skann</h2><p data-no="Fyll inn skiltet selv eller bruk kameraet til å lese det." data-en="Enter the plate manually or use the camera to read it.">Fyll inn skiltet selv eller bruk kameraet til å lese det.</p></div></article>
+      <article><span class="feature-icon">02</span><div><h2 data-no="Raskt oppslag" data-en="Quick lookup">Raskt oppslag</h2><p data-no="Oppslaget undersøker registrerte tekniske opplysninger for hengeren." data-en="The lookup checks registered technical information for the trailer.">Oppslaget undersøker registrerte tekniske opplysninger for hengeren.</p></div></article>
+      <article><span class="feature-icon">03</span><div><h2 data-no="Forståelig svar" data-en="Clear result">Forståelig svar</h2><p data-no="Se om Tempo 100-koden er registrert, ikke registrert eller uavklart." data-en="See whether the Tempo 100 code is registered, absent, or undetermined.">Se om Tempo 100-koden er registrert, ikke registrert eller uavklart.</p></div></article>
+    </section>
+
+    <section class="how-section" id="slik-fungerer-det">
+      <div class="section-heading"><span class="eyebrow" data-no="Enkelt å bruke" data-en="Easy to use">Enkelt å bruke</span><h2 data-no="Slik fungerer sjekken" data-en="How the check works">Slik fungerer sjekken</h2><p data-no="Et oppslag tar bare noen få steg. Du kan kontrollere registreringsnummeret før du søker." data-en="A lookup takes only a few steps. You can review the registration number before searching.">Et oppslag tar bare noen få steg. Du kan kontrollere registreringsnummeret før du søker.</p></div>
+      <div class="steps">
+        <article><span>1</span><h3 data-no="Finn skiltet" data-en="Read the plate">Finn skiltet</h3><p data-no="Skriv inn registreringsnummeret eller la kameraet lese skiltet." data-en="Enter the registration number or let the camera read the plate.">Skriv inn registreringsnummeret eller la kameraet lese skiltet.</p></article>
+        <article><span>2</span><h3 data-no="Start oppslaget" data-en="Run the lookup">Start oppslaget</h3><p data-no="Sjekken henter tilgjengelige tekniske kjøretøyopplysninger." data-en="The checker retrieves available technical vehicle information.">Sjekken henter tilgjengelige tekniske kjøretøyopplysninger.</p></article>
+        <article><span>3</span><h3 data-no="Les statusen" data-en="Read the status">Les statusen</h3><p data-no="Se om Tempo 100-koden er registrert på tilhengeren." data-en="See whether the Tempo 100 code is registered for the trailer.">Se om Tempo 100-koden er registrert på tilhengeren.</p></article>
+      </div>
+      <div class="notice"><span aria-hidden="true">ⓘ</span><p data-no="Et registeroppslag er ikke en godkjenning av bil og tilhenger sammen, og bekrefter ikke at alle krav til kjøring i 100 km/t er oppfylt. Kontroller alltid vognkort, godkjenningsattest og gjeldende regler." data-en="A register lookup does not approve the car and trailer combination or confirm that all requirements for driving at 100 km/h are met. Always check the vehicle documents and current rules.">Et registeroppslag er ikke en godkjenning av bil og tilhenger sammen, og bekrefter ikke at alle krav til kjøring i 100 km/t er oppfylt. Kontroller alltid vognkort, godkjenningsattest og gjeldende regler.</p></div>
+      <a class="button" href="https://api.tempo100.eu/" data-no="Åpne tilhengersjekken" data-en="Open trailer checker">Åpne tilhengersjekken <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">100</span><span>Tempo <strong>100</strong></span></a>
+    <p data-no="Informasjon om registrert Tempo 100-status for tilhengere." data-en="Information about registered Tempo 100 status for trailers.">Informasjon om registrert Tempo 100-status for tilhengere.</p>
+    <a href="https://api.tempo100.eu/personvern" data-no="Personvernerklæring" data-en="Privacy policy">Personvernerklæring</a>
+    <small>© <span id="year"></span> Tempo 100</small>
+  </footer>
+</body>
+</html>

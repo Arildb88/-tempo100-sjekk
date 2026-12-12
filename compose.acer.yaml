@@ -28,3 +28,22 @@ services:
       timeout: 5s
       retries: 3
       start_period: 15s
+
+  tempo100-website:
+    build:
+      context: .
+      dockerfile: website/Dockerfile
+    container_name: tempo100-website
+    restart: unless-stopped
+    init: true
+    ports:
+      - "127.0.0.1:8080:8080"
+    mem_limit: 64m
+    cpus: 0.25
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp:size=8m,mode=1777
